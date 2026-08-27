@@ -13,7 +13,7 @@ pipeline{
 		}
 		stage('Run Docker Image'){
 			steps{
-				h '''
+				sh '''
                     docker stop jenkins-python || true
                     docker rm jenkins-python || true
                     docker run -d \
